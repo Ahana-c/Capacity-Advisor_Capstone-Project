@@ -1,0 +1,8 @@
+streamlit>=1.20
+psutil>=5.9
+plotly>=5.11
+pandas>=2.0
+prophet>=1.1
+scikit-learn>=1.2
+openai>=1.0.0
+python-dotenv>=1.0.0
