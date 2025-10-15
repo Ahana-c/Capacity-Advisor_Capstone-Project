@@ -32,7 +32,7 @@ capacity-advisor/
 ├── chatbot_agent.py     # AI-powered LLM chatbot interface
 ├── utils.py             # Helper functions for data processing
 ├── requirements.txt     # Python dependencies
-└── README_RUN.md        # Original run instructions
+└── README.md            # Information and Instructions
 ```
 
 ---
