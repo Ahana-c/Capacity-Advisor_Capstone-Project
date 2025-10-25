@@ -15,7 +15,6 @@
 * [Setup & Installation](#setup--installation)
 * [Running the Application](#running-the-application)
 * [Usage Guide](#usage-guide)
-* [Environment Variables](#environment-variables)
 * [License](#license)
 
 ---
